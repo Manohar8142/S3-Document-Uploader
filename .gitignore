@@ -1,0 +1,12 @@
+# Secrets — never commit real AWS credentials
+.env
+
+# Uploaded documents (local fallback storage)
+uploads/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/

@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pypdf
+# --- Needed only when AWS S3 is enabled (see services/s3_client.py) ---
+boto3
+python-dotenv
+# --- Testing ---
+pytest
+httpx
